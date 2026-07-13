@@ -43,7 +43,11 @@ function VersionCheck.OnCommReceived(prefix, message, distribution, sender)
     if sender ~= VersionCheck.playerName then
         local addonVersion = str_format("%.2f", Gladdy.version_num)
         local message_num = tonumber(message) or 0
-        if message and message_num <= Gladdy.version_num then
+        -- Compare with a small epsilon: version_num is built as
+        -- major + minor (e.g. 2 + .72) which can differ from tonumber("2.72")
+        -- by one float ULP, causing a false "outdated" warning between two
+        -- players on the very same version. Real bumps step by >= 0.01.
+        if message and message_num <= Gladdy.version_num + 0.005 then
             --Gladdy:Print("Version", "\"".. addonVersion.."\"", "is up to date")
         else
             Gladdy:Warn("Current version", "\"".. addonVersion.."\"", "is outdated. Most recent version is", "\"".. message.."\"")
