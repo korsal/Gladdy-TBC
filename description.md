@@ -10,8 +10,9 @@ the MoP Classic client fixed so it runs cleanly again.
 
 ## Why this fork?
 
-The original [Gladdy](https://www.curseforge.com/wow/addons/gladdy) has not
-received a MoP Classic update, and the upstream MoP compatibility pull request
+The original [Gladdy (Classic)](https://www.curseforge.com/wow/addons/gladdy-classic)
+by DnB_Junkee has not received a MoP Classic update, and the upstream MoP
+compatibility pull request
 ([#88](https://github.com/XiconQoo/Gladdy-TBC/pull/88)) is still open and
 unreviewed. This fork exists to give MoP Classic arena players a working build in
 the meantime. If upstream resumes and merges MoP support, this fork will defer to
@@ -35,8 +36,9 @@ original Gladdy (`GladdyXZ`), so existing profiles carry over.
 ## Credits & license
 
 - Original authors: **XiconQoo, DnB_Junkee, Knall**.
+- Forked from **Gladdy (Classic)**: <https://www.curseforge.com/wow/addons/gladdy-classic>
 - MoP Classic port: **korsal**.
-- Source: <https://github.com/korsal/Gladdy-MoP>
+- Source: <https://github.com/korsal/Gladdy-TBC>
 - Licensed under the **GNU General Public License v2.0** (see `LICENSE`). This is a
   modified version distributed under the same license; it is not the official
   Gladdy release.
