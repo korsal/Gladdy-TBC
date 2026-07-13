@@ -3,7 +3,7 @@
 ## IconTexture: 236641
 ## Notes: The most powerful arena AddOn for WoW Classic - community MoP Classic (5.5.4) continuation fork
 ## Author: XiconQoo, DnB_Junkee, Knall (MoP Classic port: korsal)
-## Version: 2.72-mop.1
+## Version: 2.72-mop.2
 ## SavedVariables: GladdyXZ
 ## OptionalDeps: SharedMedia, Plater, Kui_Nameplates, NeatPlates, TidyPlates_ThreatPlates, Tukui, ElvUI
 

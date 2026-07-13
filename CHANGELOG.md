@@ -4,7 +4,7 @@ All notable changes to this MoP Classic continuation fork of Gladdy are listed
 here. This fork tracks upstream [XiconQoo/Gladdy-TBC](https://github.com/XiconQoo/Gladdy-TBC)
 and adds Mists of Pandaria Classic (5.5.4) compatibility.
 
-## [2.72-mop.1] - 2026-07-13
+## [2.72-mop.2] - 2026-07-13
 ### Added
 - Mists of Pandaria Classic (5.5.4) support, interface `50504`.
 
@@ -25,6 +25,9 @@ and adds Mists of Pandaria Classic (5.5.4) compatibility.
   that keyed `UNIT_SPELLCAST_CHANNEL_UPDATE` instead of
   `UNIT_SPELLCAST_NOT_INTERRUPTIBLE`, which left `NOT_INTERRUPTIBLE` unregistered
   and clobbered the real `CHANNEL_UPDATE` handler.
+- Version check no longer shows a false "your version is outdated" warning
+  between players running the same version (a float rounding difference made
+  two identical `2.72` clients warn each other).
 
 ### Notes
 - Based on upstream Gladdy `2.72-Release`. All other clients (TBC, WotLK, Cata)
