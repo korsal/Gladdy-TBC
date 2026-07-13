@@ -1,12 +1,9 @@
-## Interface: 50503
-## Title: Gladdy - |cFF1ADB04MoP|r
-## Version: 2.72-Release
+## Interface: 50504
+## Title: Gladdy |cFF1ADB04MoP|r
 ## IconTexture: 236641
-## Notes: The most powerful arena AddOn for WoW Classic
-## Author: XiconQoo, DnB_Junkee, Knall
-## X-Email: contact me on discord Knall#1751
-## X-Curse-Project-ID: 482332
-## X-WoWI-ID: 26350
+## Notes: The most powerful arena AddOn for WoW Classic - community MoP Classic (5.5.4) continuation fork
+## Author: XiconQoo, DnB_Junkee, Knall (MoP Classic port: korsal)
+## Version: 2.72-mop.1
 ## SavedVariables: GladdyXZ
 ## OptionalDeps: SharedMedia, Plater, Kui_Nameplates, NeatPlates, TidyPlates_ThreatPlates, Tukui, ElvUI
 
