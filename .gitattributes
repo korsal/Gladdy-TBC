@@ -1,3 +1,17 @@
 .gitattributes export-ignore
 .gitignore export-ignore
 /mytemp export-ignore
+
+# MoP (Gladdy_Mists.toc) release: exclude other clients and dev/meta files
+# so `git archive` produces a clean MoP-only package.
+/Gladdy.toc export-ignore
+/Gladdy_BCC.toc export-ignore
+/Gladdy_Wrath.toc export-ignore
+/Gladdy_Cata.toc export-ignore
+/Constants_BCC.lua export-ignore
+/Constants_Cata.lua export-ignore
+/Constants_Wrath.lua export-ignore
+/Modules/ArenaCountDown.lua export-ignore
+/README.md export-ignore
+/CHANGELOG.md export-ignore
+/description.md export-ignore
