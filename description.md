@@ -1,6 +1,6 @@
-# Gladdy MoP
+# Gladdy (MoP)
 
-**Gladdy MoP** is a community continuation fork of the arena AddOn **Gladdy**,
+**Gladdy (MoP)** is a community continuation fork of the arena AddOn **Gladdy**,
 updated for **Mists of Pandaria Classic (5.5.4)**.
 
 It is the same Gladdy you know — arena unit frames with health/power bars, cast
@@ -36,7 +36,7 @@ original Gladdy (`GladdyXZ`), so existing profiles carry over.
 
 - Original authors: **XiconQoo, DnB_Junkee, Knall**.
 - MoP Classic port: **korsal**.
-- Source: <https://github.com/korsal/Gladdy-TBC>
+- Source: <https://github.com/korsal/Gladdy-MoP>
 - Licensed under the **GNU General Public License v2.0** (see `LICENSE`). This is a
   modified version distributed under the same license; it is not the official
   Gladdy release.

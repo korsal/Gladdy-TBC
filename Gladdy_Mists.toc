@@ -1,5 +1,5 @@
 ## Interface: 50504
-## Title: Gladdy |cFF1ADB04MoP|r
+## Title: Gladdy |cFF1ADB04(MoP)|r
 ## IconTexture: 236641
 ## Notes: The most powerful arena AddOn for WoW Classic - community MoP Classic (5.5.4) continuation fork
 ## Author: XiconQoo, DnB_Junkee, Knall (MoP Classic port: korsal)
